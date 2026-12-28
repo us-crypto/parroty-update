@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1,
+  "apk": "tootilango.apk",
+  "notes": "The live teacher speaks in the voice you chose and starts sooner, the words appear with the voice, and stories have two speeds.",
+  "stores": {
+    "play": { "version": "1.0.20", "versionCode": 1000020, "minVersionCode": 1000020 }
+  },
+  "creditIn": ["play"]
+}
