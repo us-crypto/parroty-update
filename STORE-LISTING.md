@@ -40,7 +40,7 @@ A LOOK THAT FITS YOU
 A bright, playful look for kids and a calm, elegant one for grown-ups, with light and dark mode.
 
 PLANS
-Free to start, with friendly ads. Premium, Gold and Platinum give more lessons and no ads; monthly, 3-month or yearly. Cancel anytime in Google Play.
+Free to start, with friendly ads. Premium, Gold and Platinum give more lessons and more practice; monthly, 3-month or yearly. Cancel anytime in Google Play.
 
 No account, no sign-up. Your progress stays on your phone.
 
