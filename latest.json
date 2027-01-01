@@ -5,8 +5,8 @@
   "notes": "Arabic menu: German and English with Arabic explanations.",
   "stores": {
     "play": {
-      "version": "1.0.29",
-      "versionCode": 1000029,
+      "version": "1.0.30",
+      "versionCode": 1000030,
       "minVersionCode": 1000021
     }
   },
