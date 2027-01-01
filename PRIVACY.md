@@ -1,6 +1,6 @@
 # Tootilango privacy policy
 
-Last updated: December 2026 (version 1.0.0)
+Last updated: January 2027 (version 1.0.0)
 
 Tootilango is an app for practising German, French, Spanish, Russian, Chinese, Korean, Turkish and Persian with virtual teachers. This page explains what information the app uses and why.
 
@@ -15,9 +15,6 @@ If you take part in the weekly league, a random install ID, the nickname you cho
 
 ## Talking with the teacher
 So the virtual teacher can answer, the text of your messages in that conversation is sent to a cloud language-processing service and the answer comes back. We do not keep these conversations on our own servers. Please don't write sensitive personal information (passwords, card numbers, addresses) in the chat.
-
-## Language institutes
-If you run a language institute and send us a request to work together, the name, phone number or email, city and message you write are kept on our server so we can contact you. Requests that lead nowhere are deleted after 90 days at most. When a learner enters an institute's code, only an anonymous app and phone identifier is stored with that code; the institute never sees who you are.
 
 ## Microphone
 When you press the microphone button, your voice is turned into text by your phone's speech recognition service. Tootilango does not store your voice.
