@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "versionCode": 1,
+  "version": "1.0.31",
+  "versionCode": 1000031,
   "apk": "tootilango.apk",
-  "notes": "Updates now always open Google Play. Small fixes.",
+  "notes": "Arabic menu: German and English with Arabic explanations.",
   "stores": {
     "play": {
       "version": "1.0.29",
@@ -13,5 +13,11 @@
   "creditIn": [
     "play"
   ],
-  "forceFrom": null
+  "forceFrom": null,
+  "size": 58263856,
+  "sha256": "1000d823a42f8d9eb36ba8b77834fc1d4e83c4bd73fecb811d1deb948c5ca92d",
+  "notesFa": "Arabic menu: German and English with Arabic explanations.",
+  "minVersionCode": null,
+  "published": "2027-01-01T15:34:00.109Z",
+  "patches": {}
 }
