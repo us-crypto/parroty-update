@@ -29,7 +29,7 @@ The camera is used only in video calls, and only if you turn it on, to show your
 If you turn on practice reminders, Tootilango shows a reminder at the time you choose.
 
 ## Ads
-All plans, free and paid, show short, friendly ads from Google AdMob. AdMob may use your device's advertising ID to show suitable ads; you can reset or limit it in your phone's settings.
+All plans, free and paid, show short, friendly ads from Google AdMob. AdMob may use your device's advertising ID to show suitable ads; you can reset or limit it in your phone's settings. In the European Economic Area, the UK and Switzerland, Google's own message asks for your choice first, and where Google requires it you can change that choice later in Settings → Ad choices. If you told the app you are under 16, we tell Google not to use your data for personal ads.
 
 ## Purchases
 Memberships and support purchases are made only through Google Play with your Google account. Tootilango never sees your payment details. You can cancel a subscription at any time in Google Play.
