@@ -13,7 +13,7 @@
   "creditIn": [
     "play"
   ],
-  "forceFrom": null,
+  "forceFrom": 1000031,
   "size": 58263856,
   "sha256": "1000d823a42f8d9eb36ba8b77834fc1d4e83c4bd73fecb811d1deb948c5ca92d",
   "notesFa": "Arabic menu: German and English with Arabic explanations.",
