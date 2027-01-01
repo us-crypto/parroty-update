@@ -4,7 +4,14 @@
   "apk": "tootilango.apk",
   "notes": "Updates now always open Google Play. Small fixes.",
   "stores": {
-    "play": { "version": "1.0.21", "versionCode": 1000021, "minVersionCode": 1000021 }
+    "play": {
+      "version": "1.0.21",
+      "versionCode": 1000021,
+      "minVersionCode": 1000021
+    }
   },
-  "creditIn": ["play"]
+  "creditIn": [
+    "play"
+  ],
+  "forceFrom": 1000029
 }
