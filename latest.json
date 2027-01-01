@@ -5,13 +5,13 @@
   "notes": "Updates now always open Google Play. Small fixes.",
   "stores": {
     "play": {
-      "version": "1.0.21",
-      "versionCode": 1000021,
-      "minVersionCode": 1000021
+      "version": "1.0.29",
+      "versionCode": 1000029,
+      "minVersionCode": 1000029
     }
   },
   "creditIn": [
     "play"
   ],
-  "forceFrom": 1000029
+  "forceFrom": 1000030
 }
