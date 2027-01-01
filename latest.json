@@ -7,11 +7,11 @@
     "play": {
       "version": "1.0.29",
       "versionCode": 1000029,
-      "minVersionCode": 1000029
+      "minVersionCode": 1000021
     }
   },
   "creditIn": [
     "play"
   ],
-  "forceFrom": 1000030
+  "forceFrom": null
 }
